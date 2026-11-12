@@ -222,6 +222,25 @@ body {
     line-height: 1.6;
 }
 
+/* Single-page layout (no opening cover) */
+.single-page {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    opacity: 1;
+    animation: none;
+}
+
+.single-page .content-container {
+    max-width: 600px;
+}
+
+.single-page .details-section {
+    margin-top: 20px;
+}
+
 /* Animations */
 .fade-in {
     opacity: 0;
